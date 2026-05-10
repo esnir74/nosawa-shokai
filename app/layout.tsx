@@ -4,9 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "株式会社西防水 | 防水工事なら神奈川県横浜市港北区の株式会社西防水へ",
+  title: "株式会社野佐和商会 | 吹田市・豊中市で防水工事・塗装工事なら",
   description:
-    "株式会社西防水は神奈川県横浜市港北区に事務所を構え、防水工事を請け負っております。神奈川県・東京都・埼玉県・千葉県にて戸建て住宅やマンションなどに対応しています。ただいま弊社では求人募集中です。",
+    "株式会社野佐和商会は大阪府吹田市の防水工事・塗装工事会社です。吹田市や近隣の豊中市を中心に、関西圏の防水工事・塗装工事・雨漏り補修を承っています。",
 };
 
 export default function RootLayout({

@@ -34,14 +34,14 @@ export default function Header() {
               scrolled ? "text-ink" : "text-white"
             }`}
           >
-            株式会社西防水
+            株式会社野佐和商会
           </span>
           <span
             className={`font-display text-[10px] tracking-widest uppercase transition-colors ${
               scrolled ? "text-muted" : "text-white/70"
             }`}
           >
-            Nishi Waterproofing
+            Nosawa Shokai
           </span>
         </Link>
 
@@ -62,7 +62,7 @@ export default function Header() {
             className={`px-5 py-2 text-sm font-medium rounded transition-all ${
               scrolled
                 ? "bg-water text-white hover:bg-accent"
-                : "bg-white/20 text-white border border-white/40 hover:bg-white hover:text-water"
+                : "bg-white text-water hover:bg-accent hover:text-white"
             }`}
           >
             お問い合わせ

@@ -7,9 +7,9 @@ import { FadeUp } from "@/components/FadeIn";
 import { works } from "@/data/site";
 
 export const metadata = {
-  title: "施工事例 | 株式会社西防水",
+  title: "施工事例 | 株式会社野佐和商会",
   description:
-    "株式会社西防水の施工事例。神奈川・東京・埼玉・千葉での防水工事実績をご紹介します。",
+    "株式会社野佐和商会の施工事例。施工の事例やお客様へのお知らせを更新しています。",
 };
 
 export default function JissekiPage() {

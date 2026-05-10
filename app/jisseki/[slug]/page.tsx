@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const work = works.find((w) => w.slug === slug);
   if (!work) return {};
   return {
-    title: `${work.title} | 株式会社西防水`,
+    title: `${work.title} | 株式会社野佐和商会`,
     description: work.description,
   };
 }

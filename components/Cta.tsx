@@ -6,7 +6,7 @@ interface CtaProps {
   message?: string;
 }
 
-export default function Cta({ message = "建物の不安を、早めに相談できる相手に。" }: CtaProps) {
+export default function Cta({ message = "小さな作業やご相談のみでも承っております。" }: CtaProps) {
   return (
     <section className="bg-water py-20 px-6">
       <div className="max-w-content mx-auto text-center">
@@ -17,7 +17,7 @@ export default function Cta({ message = "建物の不安を、早めに相談で
           {message}
         </h2>
         <p className="text-white/70 text-sm mb-10">
-          防水工事に関するお困りごとがございましたら、お気軽にご相談ください。
+          ご相談・お見積り無料。お急ぎの方はお電話でお問い合わせください。
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Link

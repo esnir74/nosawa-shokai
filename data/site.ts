@@ -1,178 +1,201 @@
 export const siteConfig = {
-  name: "株式会社西防水",
-  tagline: "防水工事なら神奈川県横浜市港北区の株式会社西防水へ｜求人募集中！",
+  name: "株式会社野佐和商会",
+  tagline: "吹田市・豊中市で防水工事・塗装工事なら株式会社野佐和商会",
   description:
-    "株式会社西防水は神奈川県横浜市港北区に事務所を構え、防水工事を請け負っております。神奈川県・東京都・埼玉県・千葉県にて戸建て住宅やマンションなどに対応しています。",
-  tel: "045-512-5949",
-  mobile: "090-7287-0341",
-  address: "〒223-0066 神奈川県横浜市港北区高田西5-3-10",
-  email: "",
-  hours: "8:00〜17:00",
-  holiday: "日曜日",
-  url: "http://nishibousui.com/",
+    "株式会社野佐和商会は大阪府吹田市の防水工事・塗装工事会社です。吹田市や近隣の豊中市を中心に、関西圏の防水工事・塗装工事・雨漏り補修を承っています。ご相談・お見積もりは無料ですので、お気軽にお問い合わせください。",
+  tel: "06-6155-9981",
+  fax: "06-6155-9982",
+  email: "info@nosawa-shokai.com",
+  address: "〒565-0853 大阪府吹田市春日1丁目1-1 304号",
+  hours: "9:00〜19:00",
+  area: "大阪府吹田市を中心に関西全域で対応",
+  url: "http://www.nosawa-shokai.com",
 };
 
 export const navItems = [
-  { label: "業務案内", href: "/work" },
+  { label: "選ばれる理由", href: "/concept" },
+  { label: "業務内容", href: "/service" },
   { label: "施工事例", href: "/jisseki" },
-  { label: "各種募集", href: "/recruit" },
+  { label: "お知らせ", href: "/news" },
   { label: "会社概要", href: "/information" },
-  { label: "ブログ", href: "/blog" },
   { label: "お問い合わせ", href: "/contact" },
+];
+
+export const services = [
+  {
+    slug: "amagamori",
+    title: "雨漏り補修",
+    en: "Leak Repair",
+    image: "/images/34318907_m.jpg",
+    excerpt:
+      "お住まいの天井や壁に雨染みやカビが発生している場合は直ぐに当社までご相談ください。放っておくと建物の躯体部分まで腐らせてしまいます。",
+  },
+  {
+    slug: "waterproof",
+    title: "防水工事",
+    en: "Waterproofing",
+    image: "/images/22875445_s.jpg",
+    excerpt:
+      "建物を雨風や直射日光から守るためには、定期的な防水工事が必要です。豊富な実績がある当社だからこそ、長持ちする施工には自信があります。",
+  },
+  {
+    slug: "outer-wall-repair",
+    title: "外壁改修・補修",
+    en: "Outer Wall Repair",
+    image: "/images/23558644_s.jpg",
+    excerpt:
+      "雨漏り補修や防水工事、外壁改修、塗装工事といった建物を水分から守る工事を行っています。",
+  },
+  {
+    slug: "painting",
+    title: "外壁塗装・屋根塗装",
+    en: "Painting",
+    image: "/images/34081256_s.jpg",
+    excerpt:
+      "吹田市や近隣の豊中市を中心に、関西圏の防水工事・塗装工事・雨漏り補修を承っています。",
+  },
+  {
+    slug: "sealing",
+    title: "シーリング工事",
+    en: "Sealing",
+    image: "/images/24674818_s.jpg",
+    excerpt:
+      "建物を水分から守るため、雨漏り補修や防水工事とあわせてご相談ください。",
+  },
+  {
+    slug: "exterior",
+    title: "外構・エクステリア",
+    en: "Exterior",
+    image: "/images/24674942_s.jpg",
+    excerpt:
+      "戸建住宅はもちろんのこと、マンションや店舗、大型施設とどんな建物でも対応可能です。",
+  },
+  {
+    slug: "materials",
+    title: "建設資材販売",
+    en: "Materials",
+    image: "/images/22799574_s.jpg",
+    excerpt:
+      "土木産業資材や安全標識、工事看板、保安用品などの工事備品をお求めの方は、当社までご相談を。資材の定期購入や大量注文も喜んで承ります。",
+  },
 ];
 
 export const works = [
   {
-    slug: "veranda-sheet",
-    title: "ベランダシート防水",
-    location: "埼玉県本庄市",
-    description: "埼玉県本庄市にてベランダ塩ビシート防水施工",
-    date: "2021-11-12",
-    image: "/images/22799574_s.jpg",
-    tag: "Balcony",
+    slug: "amamori-onayami-2024",
+    title: "雨漏りのお悩みありませんか？？",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "雨漏りのお悩みありませんか？？",
+    date: "2024-10-01",
+    image: "/images/34318907_m.jpg",
+    tag: "雨漏り補修",
   },
   {
-    slug: "chiba-waterproof",
-    title: "千葉市 防水工事",
-    location: "千葉市",
-    description: "施工前後の比較写真あり",
-    date: "2021-01-05",
+    slug: "reform-2024",
+    title: "リフオーム工事お任せください！！",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "リフオーム工事お任せください！！",
+    date: "2024-06-30",
     image: "/images/23558644_s.jpg",
-    tag: "Roof",
+    tag: "施工事例",
   },
   {
-    slug: "chigasaki-waterproof",
-    title: "茅ヶ崎市 防水工事",
-    location: "茅ヶ崎市",
-    description: "施工前後の比較写真あり",
-    date: "2021-01-05",
+    slug: "urethane-roof",
+    title: "屋上ウレタン防水補修工事に行ってきました！！",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "屋上ウレタン防水補修工事に行ってきました！！",
+    date: "2024-02-06",
+    image: "/images/22875445_s.jpg",
+    tag: "防水工事",
+  },
+  {
+    slug: "amamori-2024-01",
+    title: "雨漏りのお悩みありませんか？？",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "雨漏りのお悩みありませんか？？",
+    date: "2024-01-16",
+    image: "/images/24674818_s.jpg",
+    tag: "雨漏り補修",
+  },
+  {
+    slug: "amamori-2023-12",
+    title: "雨漏りのお悩みありませんか？？",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "雨漏りのお悩みありませんか？？",
+    date: "2023-12-25",
     image: "/images/34081256_s.jpg",
-    tag: "Exterior",
+    tag: "雨漏り補修",
   },
   {
-    slug: "fujisawa-waterproof",
-    title: "藤沢市 防水工事",
-    location: "藤沢市",
-    description: "施工前後の比較写真あり",
-    date: "2021-01-05",
-    image: "/images/34203534_s.jpg",
-    tag: "Common Space",
+    slug: "reform-house",
+    title: "お家のリフォーム工事はお任せください！！",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "お家のリフォーム工事はお任せください！！",
+    date: "2023-12-04",
+    image: "/images/24674942_s.jpg",
+    tag: "施工事例",
+  },
+  {
+    slug: "amamori-consultation",
+    title: "雨漏りご相談ください！！",
+    location: "大阪府吹田市を中心に関西全域",
+    description: "雨漏りご相談ください！！",
+    date: "2023-11-24",
+    image: "/images/22799574_s.jpg",
+    tag: "雨漏り補修",
   },
 ];
 
-export const blogPosts = [
+export const newsPosts = [
   {
-    slug: "recruit-2026",
-    title: "未経験からプロを目指す防水工事スタッフを募集！",
-    date: "2026-02-27",
+    slug: "new-year-holiday",
+    title: "年末年始のお知らせ！！",
+    date: "2023-12-26",
     category: "お知らせ",
-    excerpt:
-      "株式会社西防水では、事業拡大に伴い、戸建てやアパート、店舗などの防水工事に携わる新しい仲間を募集しております。",
-    body: `株式会社西防水では、事業拡大に伴い、戸建てやアパート、店舗などの防水工事に携わる新しい仲間を募集しております。
-
-私たちは神奈川県横浜市港北区を拠点に、建物の寿命を延ばし、人々の暮らしを守る大切な役割を担っています。
-
-今回の求人にあたり、これまでの経験や学歴はいっさい問いません。実際に弊社で活躍しているスタッフのほとんどが、未経験の状態からスタートしています。
-
-弊社では、新人の方が着実にスキルを習得できるよう、独自の教育制度を整えています。現場での実践を通じて、基礎から丁寧にバックアップいたしますので、どなたでも安心して一歩を踏み出すことができます。
-
-私たちが求めているのは、今のスキルよりも「これから」への意欲です。「一生モノの技術を身につけたい」「今の自分よりもさらにステップアップしたい」という前向きな想いを私たちは全力で応援します。
-
-日々の頑張りを正当に評価し、成長を実感できる環境をご用意してあなたをお待ちしております。
-
-横浜の地で、私たちと共に建物の未来を支えるプロフェッショナルを目指してみませんか？少しでも興味をお持ちいただけましたら、まずはお気軽にご連絡ください。`,
-    image: "/images/3727372_s.jpg",
-  },
-  {
-    slug: "recruit-2025",
-    title: "やる気次第でプロに！株式会社西防水でキャリアを築こう！",
-    date: "2025-12-05",
-    category: "お知らせ",
-    excerpt:
-      "建設業界で一歩を踏み出したい皆さまへ、新しいキャリアを築く絶好の機会をご案内いたします。",
-    body: `建設業界で一歩を踏み出したい皆さまへ、新しいキャリアを築く絶好の機会をご案内いたします。
-
-株式会社西防水では、防水工事の分野で活躍を夢見る意欲的な求職者を募集しております！
-
-防水工事のスペシャリストとして尊敬される職人への道は、弊社から始まります。年齢や経験の有無を問わず、全ての意欲ある方々にチャンスがございます。弊社の社内独自の教育制度を通じて、徹底した技術指導と実践を組み合わせ、一人前の職人を育成いたします。
-
-神奈川県横浜市港北区を拠点に、神奈川県・東京都・埼玉県・千葉県で活躍する機会も豊富にあり、様々な施工現場で実力をつけることが可能ですよ。
-
-戸建て、アパート、マンション、店舗など幅広い施工現場で、技術を磨きながら、豊富な経験を積むことができます。業務に必要な資格については、会社が取得をサポートします。「１級防水施工技能士」などの国家資格にもチャレンジしていただけますので、一生のスキルとキャリアを構築できることが弊社求人の大きな魅力です。
-
-興味のある方は各種募集ページをご覧のうえ、ぜひ弊社求人にご応募ください！みなさまと面接でお会いできることを楽しみにしています！`,
+    excerpt: "年末年始のお知らせ！！",
+    body: "年末年始のお知らせ！！",
     image: "/images/5050292_s.jpg",
   },
   {
-    slug: "sheet-waterproof-adhesive-2",
-    title: "塩ビシート防水密着工法",
-    date: "2021-06-06",
-    category: "施工実績",
-    excerpt: "神奈川県でシート防水施工",
-    body: "神奈川県でシート防水施工",
-    image: "/images/22875445_s.jpg",
-  },
-  {
-    slug: "sheet-waterproof-adhesive-1",
-    title: "塩ビシート防水密着工法",
-    date: "2021-06-06",
-    category: "施工実績",
-    excerpt: "横浜市にて塩ビシート防水施工",
-    body: "横浜市にて塩ビシート防水施工",
-    image: "/images/24462706_s.jpg",
-  },
-  {
-    slug: "sheet-waterproof-tokyo",
-    title: "塩ビシート防水施工",
-    date: "2021-04-08",
-    category: "施工実績",
-    excerpt: "都内で塩ビシート防水工事行なってきました。",
-    body: "都内で塩ビシート防水工事行なってきました。",
-    image: "/images/24674818_s.jpg",
-  },
-  {
-    slug: "sheet-waterproof-kokubunji",
-    title: "シート防水工事",
-    date: "2021-04-02",
-    category: "施工実績",
-    excerpt: "国分寺市でシート防水工事",
-    body: "国分寺市でシート防水工事",
-    image: "/images/24674942_s.jpg",
-  },
-  {
-    slug: "sheet-waterproof-mechanical",
-    title: "シート防水機械固定",
-    date: "2021-04-01",
-    category: "施工実績",
-    excerpt: "シート防水の機械固定工法にて施工してきました。",
-    body: "シート防水の機械固定工法にて施工してきました。",
+    slug: "amamori-onayami",
+    title: "雨漏りのお悩みありませんか？？",
+    date: "2024-10-01",
+    category: "施工事例",
+    excerpt: "雨漏りのお悩みありませんか？？",
+    body: "雨漏りのお悩みありませんか？？",
     image: "/images/34318907_m.jpg",
   },
   {
-    slug: "sheet-waterproof-yokohama",
-    title: "塩ビシート防水工事",
-    date: "2021-03-13",
-    category: "施工実績",
-    excerpt: "横浜市旭区にて塩ビシート防水工事してきました。",
-    body: "横浜市旭区にて塩ビシート防水工事してきました。",
-    image: "/images/22096224_s.jpg",
+    slug: "reform-osusume",
+    title: "リフオーム工事お任せください！！",
+    date: "2024-06-30",
+    category: "施工事例",
+    excerpt: "リフオーム工事お任せください！！",
+    body: "リフオーム工事お任せください！！",
+    image: "/images/23558644_s.jpg",
   },
 ];
 
+export const blogPosts = newsPosts;
+
 export const companyInfo = [
-  { label: "会社名", value: "株式会社西防水" },
-  { label: "代表者名", value: "西 晃平" },
-  { label: "創業", value: "平成24年5月" },
-  { label: "設立", value: "令和元年12月27日" },
-  { label: "TEL＆FAX", value: "045-512-5949" },
-  { label: "担当者直通", value: "090-7287-0341" },
-  { label: "住所", value: "〒223-0066 神奈川県横浜市港北区高田西5-3-10" },
-  { label: "営業時間", value: "8:00〜17:00" },
-  { label: "定休日", value: "日曜日" },
-  { label: "保有資格", value: "1級防水施工技能士" },
-  { label: "業務内容", value: "防水工事" },
+  { label: "会社名", value: "株式会社野佐和商会" },
+  { label: "代表取締役", value: "萩原 勝" },
+  { label: "電話番号", value: "06-6155-9981" },
+  { label: "FAX番号", value: "06-6155-9982" },
+  { label: "住所", value: "〒565-0853 大阪府吹田市春日1丁目1-1 304号" },
+  { label: "営業時間", value: "9:00〜19:00" },
+  { label: "メールアドレス", value: "info@nosawa-shokai.com" },
+  { label: "サイトURL", value: "http://www.nosawa-shokai.com" },
   {
-    label: "対応エリア",
-    value: "神奈川県横浜市港北区を拠点に同県・東京都・埼玉県・千葉県",
+    label: "業務内容",
+    value:
+      "雨漏り補修 / 防水工事 / 外壁改修・補修工事 / 外壁塗装・屋根塗装 / シーリング工事 / 外構工事・エクステリア / 建設資材販売",
   },
+  {
+    label: "所有資格",
+    value: "大阪府知事 建設業許可 第142700号 / 2級建築施工管理技士",
+  },
+  { label: "対応エリア", value: "大阪府吹田市を中心に関西全域で対応" },
+  { label: "取扱メーカー", value: "建設資材全般取り扱いしております。" },
 ];
